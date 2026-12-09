@@ -1,0 +1,179 @@
+ul{
+	display: flex;
+	gap: 20px;
+
+}
+.nav {
+	display: flex;
+	justify-content: space-between;
+	padding: 20px;
+	position: sticky;
+	top: 0px;
+	z-index: 100;
+}
+.footer{
+	margin-top: 100px;
+	padding: 20px;
+	background-color: rgba(0, 0, 0, 0.65);
+	box-shadow: 0 0 20px;
+	border-radius: 20px;
+	
+}
+li {
+	list-style: none;
+}
+.nav a{
+	text-decoration: none;
+	color: black;
+	
+	padding: 5px;
+	box-shadow: 0 0 20px;
+	align-items: center;
+	border-radius: 20px;
+}
+a:hover{
+	background-color: darkred;
+	box-shadow: 0 0 20px;
+	color: white;
+}
+.ho{
+	background-color: blueviolet;
+	color: goldenrod;
+}
+#logo{
+	cursor: pointer;
+}
+#logo:hover{
+	transform: scale(1.2);
+}
+.footer h2{
+   margin-left: 600px;
+   font-size: 30px;
+}
+.footer p{
+	font-size: 20px;
+}
+#btn{
+	
+	border-radius: 20px;
+	margin-top: 100px;
+	margin-left: 600px;
+	
+	font-size: 20px;
+	
+	width: 90px;
+	text-decoration: none;
+	box-shadow: 0 0 20px;
+}
+#cird{
+	display: flex;
+	gap: 30px;
+	margin-top: 100px;
+	flex-wrap: wrap;
+}
+.box {
+	box-shadow: 0 0 20px;
+	height: 200px;
+	width: 300px;
+	border-radius: 20px;
+	margin-left: 100px;
+}
+.hre h1{
+	margin-left: 300px;
+	font-size: 40px;
+	padding: 10px;
+	box-shadow: 0 0 20px;
+	height: 90px;
+	border-radius: 20px;
+	width: 760px;
+}
+.box:hover{
+	transform: scale(1.1);
+	height: 200px;
+	background-color: red;
+	width: 300px;
+}
+.boc h2{
+	margin-left: 600px;
+	padding: 10px;
+	box-shadow: 0 0 20px;
+	width: 150px;
+	border-radius: 20px;
+}
+.box img{
+	height: 100%;
+	width: 100%;
+	border-radius: 20px;
+}
+#cird h1{
+	margin-left: 300px;
+	padding: 10px;
+	box-shadow: 0 0 20px;
+	border-radius: 20px;
+}
+
+#cird p{
+	font-size: 20px;
+	margin-left: 30px;
+}
+.ph{
+	height: 200px;
+	width: 200px;
+	box-shadow: 0 0 20px;
+	border-radius: 20px;
+	margin-left: 100px;
+	gap: 40px;
+	flex-wrap: wrap;
+	margin-top: 30px;
+	padding: 30px;
+
+}
+.produts h1{
+	margin-left: 500px;
+	padding: 10px;
+	box-shadow: 0 0 20px;
+	border-radius: 20px;
+	width: 170px;
+}
+.ph:hover{
+	transform: scale(1.1);
+}
+#fd{
+	display: flex;
+	flex-wrap: wrap;
+}
+.kl h2{
+	margin-left: 100px;
+}
+.kl p{
+	margin-left: 100px;
+}
+.kl p:hover{
+	transform: scale(1.1);
+}
+.kl h2:hover{
+	transform: scale(1.1);
+}
+#fd img{
+	border-radius: 20px;
+	box-shadow: 0 0 20px;
+	
+}
+.bod{
+	padding: 10px;
+	box-shadow: 0 0 20px;
+	width: 600px;
+	border-radius: 20px;
+	margin-left: 300px;
+}
+.bod ul{
+	display: flex;
+	flex-direction: column;
+}
+.bod h6{
+	font-size: 30px;
+	margin-left: 200px;
+}
+body {
+  font-family: Arial, sans-serif;
+}
